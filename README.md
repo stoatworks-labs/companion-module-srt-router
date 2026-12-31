@@ -15,12 +15,12 @@ The [project page](https://stoatworks-labs.com/software/companion-srt-router/) h
 
 ## Download
 
-**[v1.0.6](https://github.com/stoatworks-labs/companion-module-srt-router/releases/tag/v1.0.6)**
+**[v1.0.7](https://github.com/stoatworks-labs/companion-module-srt-router/releases/tag/v1.0.7)**
 
 This release contains:
 
-- [`companion-module-srt-router-pkg.tgz`](https://github.com/stoatworks-labs/companion-module-srt-router/releases/latest/download/companion-module-srt-router-pkg.tgz) — npm package, 25 KB
-- [`srt-router-1.0.6.tgz`](https://github.com/stoatworks-labs/companion-module-srt-router/releases/download/v1.0.6/srt-router-1.0.6.tgz) — npm package, 25 KB
+- [`companion-module-srt-router-pkg.tgz`](https://github.com/stoatworks-labs/companion-module-srt-router/releases/latest/download/companion-module-srt-router-pkg.tgz) — npm package, 26 KB
+- [`srt-router-1.0.7.tgz`](https://github.com/stoatworks-labs/companion-module-srt-router/releases/download/v1.0.7/srt-router-1.0.7.tgz) — npm package, 26 KB
 
 All builds, checksums and release notes: [github.com/stoatworks-labs/companion-module-srt-router/releases](https://github.com/stoatworks-labs/companion-module-srt-router/releases).
 
